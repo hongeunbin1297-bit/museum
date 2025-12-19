@@ -4,7 +4,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    cursor: url('../images/mouse.png') 2 2, auto;
+    /* cursor: url('../images/mouse.png') 2 2, auto; */
 }
 
 @media screen and (max-width:1440px) {
@@ -89,11 +89,6 @@
         padding-top: 5%;
     }
 
-    .mapimg img {
-        width: 100%;
-        padding-bottom: 10%;
-    }
-
     .event h2 {
         margin-left: 0;
     }
@@ -104,6 +99,14 @@
 
     .ellipses {
         margin-top: 0;
+    }
+
+    .textbox{
+        align-items: center;
+
+    }
+    .noticebanner img {
+        height: auto;
     }
 }
 
@@ -328,6 +331,9 @@
     .signul li {
         font-size: 0.8rem;
     }
+.noticebanner {
+    display: none;
+}
 
 }
 
